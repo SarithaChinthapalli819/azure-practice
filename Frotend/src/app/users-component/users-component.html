@@ -1,0 +1,29 @@
+<div class="users-container">
+
+  <ng-container *ngFor="let item of usersList">
+    <div class="user-card">
+
+      <div>
+        <label>First Name:</label>
+        <span>{{ item.firstName }}</span>
+      </div>
+
+      <div>
+        <label>Last Name:</label>
+        <span>{{ item.lastName }}</span>
+      </div>
+
+      <div>
+        <label>User Name:</label>
+        <span>{{ item.userName }}</span>
+      </div>
+
+      <div>
+        <label>User Email:</label>
+        <span>{{ item.userEmail }}</span>
+      </div>
+
+    </div>
+  </ng-container>
+
+</div>

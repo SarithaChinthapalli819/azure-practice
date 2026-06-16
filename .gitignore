@@ -1,0 +1,22 @@
+# .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.DotSettings.user
+
+# Node / Angular
+node_modules/
+dist/
+tmp/
+out-tsc/
+/.angular/cache
+.sass-cache/
+coverage/
+npm-debug.log
+yarn-error.log
+
+# OS
+.DS_Store
+Thumbs.db
